@@ -55,7 +55,7 @@ This is the Node.js / Express backend for the ECS Delivery and Dispatch Manageme
 Since there is no public registration, you must create the initial Admin user manually. 
 **Note:** Since you have switched to a new MongoDB Atlas database, the database is currently empty. You will need to run this setup step again to create your Admin account in the new database.
 
-Send a POST request to: `http://localhost:5000/api/auth/setup-admin`
+Send a POST request to: `https://ecs-app-backend.vercel.app/api/auth/setup-admin`
 With a JSON Body:
 ```json
 {
@@ -67,6 +67,8 @@ With a JSON Body:
 *Note: This route automatically closes once an admin user exists in the database.*
 
 ## API Endpoints List
+
+**Base URL for Postman:** `https://ecs-app-backend.vercel.app`
 
 ### Auth (`/api/auth`)
 - `POST /login` - Login for Admin & Driver
